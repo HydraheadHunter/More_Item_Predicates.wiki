@@ -2,7 +2,7 @@
 `mip:count`
 
 # Function
-Count checks how many items are in a stack. The stack's item count is coerced into a float between `0` and `1` y dividing it by `10,000` (so `1` = `0.00001`).
+Count checks how many items are in a stack. The stack's item count is coerced into a float between `0` and `1` y dividing it by `10,000` (so `1` = `0.0001`).
 
 Any stack with the specified number of items, or more, in it will have its' model over-ridden.
 
@@ -15,15 +15,15 @@ A model which gives sugarcane a special model when there is just one or two of i
   "textures: { "layer0": "minecraft/item/sugar_cane},
   "overrides":[
     {
-      predicate :{ "mip:count": 0.00001},
+      predicate :{ "mip:count": 0.0001},
       model     :{ "minecraft:item/single_sugar_cane"  }
     },
     {
-      predicate :{ "mip:count": 0.00002},
+      predicate :{ "mip:count": 0.0002},
       model     :{ "minecraft:item/double_sugarcane"   }
     },
     {
-      predicate :{ "mip:count": 0.00003},
+      predicate :{ "mip:count": 0.0003},
       model     :{ "minecraft:item/default_sugarcane"  }
     }
   ]
