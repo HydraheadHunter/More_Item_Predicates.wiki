@@ -6,7 +6,7 @@ Count checks how many items are in a stack. The stack's item count is coerced in
 
 Any stack with the specified number of items, or more, in it will have its' model over-ridden.
 
-### Example uses
+### Example Uses
 
 A model which gives sugarcane a special model when there is just one or two of in the stack.
 ```
