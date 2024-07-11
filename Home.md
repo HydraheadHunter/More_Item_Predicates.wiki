@@ -30,6 +30,8 @@ whatever the default model
 }
 ```
 
+Overrides apply in order (each override overrides all overrides before it) so related predicates should be sorted in accending order. Any out of order predicates will always be overridden, as if not there. 
+
 Using this mod effectively requires a basic understanding of how vanilla texture packs work.
 
 
