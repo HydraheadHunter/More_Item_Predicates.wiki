@@ -11,24 +11,25 @@ whatever the default model
 
 "overrides": [
     {
-        "predicate" : { "more_item_predicates:example_predicate" : |value between 0 and 1|  },
-        "model" : "minecraft:item/example_model_1
+        "predicate" : { "more_item_predicates:example_predicate_1" : |value between 0 and 1|  },
+        "model"     : "minecraft:item/example_model_1
     },
     {
         "predicate" : { "more_item_predicates:example_predicate_2" : |value between 0 and 1|  },
-        "model" : "minecraft:item/example_model_2
+        "model"     : "minecraft:item/example_model_2
     },
     {
-        "predicate" : { 
+        "predicate" : 
+        { 
              "more_item_predicates:example_and_predicate_1" : |value between 0 and 1|,
-             "more_item_predicates:example_and_predicate_2  : |value between 0 and 1|
-},
-        "model" : "minecraft:item/example_model_and
+             "more_item_predicates:example_and_predicate_2" : |value between 0 and 1|
+        },
+        "model"     : "minecraft:item/example_model_and
     }
 ]
 }
 ```
 
-It's reccommended you understand how vanilla texture packs work when using this mod.
+Using this mod effectively requires a basic understanding of how vanilla texture packs work.
 
 
