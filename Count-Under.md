@@ -6,7 +6,7 @@ Count Underchecks how many items are in a stack fewer than that stack's maximum 
 
 Notably, however, any stack with the specified number of items, or more missing will be overridden; that is, count under applies to all stacks of the specified size or SMALLER.
 
-### Example Uses
+## Example Uses
 A model which gives cobblestone a special model when there isn't enough to activate an standard Impulse item sorter.
 ```{
   "parent": "minecraft:block/cobblestone",
