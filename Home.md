@@ -11,18 +11,18 @@ whatever the default model
 
 "overrides": [
     {
-        "predicate" : { "more_item_predicates:example_predicate_1" : |value between 0 and 1|  },
+        "predicate" : { "mip:example_predicate_1" : |value between 0 and 1|  },
         "model"     : "minecraft:item/example_model_1
     },
     {
-        "predicate" : { "more_item_predicates:example_predicate_2" : |value between 0 and 1|  },
+        "predicate" : { "mip:example_predicate_2" : |value between 0 and 1|  },
         "model"     : "minecraft:item/example_model_2
     },
     {
         "predicate" : 
         { 
-             "more_item_predicates:example_and_predicate_1" : |value between 0 and 1|,
-             "more_item_predicates:example_and_predicate_2" : |value between 0 and 1|
+             "mip:example_and_predicate_1" : |value between 0 and 1|,
+             "mip:example_and_predicate_2" : |value between 0 and 1|
         },
         "model"     : "minecraft:item/example_model_and
     }
