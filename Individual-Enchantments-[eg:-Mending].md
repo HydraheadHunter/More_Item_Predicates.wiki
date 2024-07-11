@@ -72,3 +72,6 @@ A model that gives a diamond pick axe a special model if it has fortune III or i
 }
 ```
 
+# Compatability
+I ain't clever enough to figure how to make this work for non-vanilla enchantments. If you wanna add compatability for this or that, make a pull request.
+
