@@ -2,7 +2,7 @@
 `mip:enchantments`
 
 # Function
-Enchantments is a binary predicate that checks whether an item's data components `enchantments` contains any enchantments. If there are _any_ enchantments, the predicate is a `1`: if there are none, it's a `0`.
+Enchantments is a binary predicate that checks whether an item's `enchantments` data components contains any enchantments. If there are _any_ enchantments, the predicate is a `1`: if there are none, it's a `0`.
 
 ## Note
 Enchantments should not be confused with Stored Enchantments, which checks an item's `stored_enchantments` data component. 
