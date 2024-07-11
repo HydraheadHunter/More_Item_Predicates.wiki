@@ -2,7 +2,8 @@ This mod adds more predicates for use in overriding item model .jsons, in order 
 
 The onus for this mods existance is I was tired on waiting for CIT Resewn to update to 1.21 so that I could have enchanted books render based on their stored effects, so I thought: I'd do it myself.
 
-All predicates added by this mod can be used in texture packs identically to vanilla item predicates by adding them to the item model .json following the over-ride format`
+All predicates added by this mod can be used in texture packs identically to vanilla item predicates by adding them to the item model .json following the over-ride format
+```
 {
 ... 
 whatever the default model
@@ -26,7 +27,7 @@ whatever the default model
     }
 ]
 }
-`
+```
 
 It's reccommended you understand how vanilla texture packs work when using this mod.
 
