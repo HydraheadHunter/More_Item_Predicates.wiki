@@ -12,7 +12,7 @@ A model which gives ender pearls a special model if they can stack to more than 
   "textures: { "layer0": "minecraft/item/ender_pearl},
   "overrides":[
     {
-      predicate :{ "mip:count": 0.00017 },
+      predicate :{ "mip:count": 0.0017 },
       model     :{ "minecraft:item/more_ender_pearls" }
     }
   ]
