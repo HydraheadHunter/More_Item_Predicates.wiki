@@ -20,7 +20,7 @@ Stored causes the predicate to only check an item's `stored_enchantments` data c
 
 ### Level
 `mip:[enchantment_name].level`
-Level changes the predicate from a binary to a float. The predicate to check the enchantments' levels in both components and returns whichever level is higher. The value is coerced between `0` and `1` by dividing by `1,000` (so `1` = `0.001`).
+Level changes the predicate from a binary to a float. The predicate to check the enchantments' levels in both components and returns whichever has the highest level. The value is coerced between `0` and `1` by dividing by `1,000` (so `1` = `0.001`).
 
 ## Example Uses
 
@@ -31,19 +31,19 @@ A model which an enchanted book a special model, if it has mending, any level of
   "textures: { "layer0": "minecraft/item/enchanted_book},
   "overrides":[
     {
-      predicate :{ "mip:mending": 0.001},
+      predicate :{ "mip:mending": 1},
       model     :{ "minecraft:item/enchanted_books/mending"  }
     },
     {
-      predicate :{ "mip:bane_of_arthropods": 0.001},
+      predicate :{ "mip:bane_of_arthropods": 1},
       model     :{ "minecraft:item/enchanted_books/worst_enchantment"  }
     },
     {
-      predicate :{ "mip:knockback": 0.001},
+      predicate :{ "mip:knockback.level": 0.001},
       model     :{ "minecraft:item/enchanted_books/yeet"  }
     },
     {
-      predicate :{ "mip:knockback": 0.002},
+      predicate :{ "mip:knockback.level": 0.002},
       model     :{ "minecraft:item/enchanted_books/yeet_harder"  }
     }
   ]
@@ -56,7 +56,7 @@ A model that gives an enchanted book a special model if it has both mending and 
   "textures: { "layer0": "minecraft/item/enchanted_book},
   "overrides":[
     {
-      predicate :{ "mip:mending": 0.001, "mip:unbreaking": 0.003},
+      predicate :{ "mip:mending": 1, "mip:unbreaking.level": 0.003},
       model     :{ "minecraft:item/enchanted_books/mending_plus_unbreaking"  }
     }
   ]
@@ -69,11 +69,11 @@ A model that gives a diamond pick axe a special model if it has fortune III or i
   "textures: { "layer0": "minecraft/item/diamond_pickaxe},
   "overrides":[
     {
-      predicate :{ "mip:fortune": 0.003},
+      predicate :{ "mip:fortune.level": 0.003},
       model     :{ "minecraft:item/fortunate/diamond_pickaxe" }
     },
     {
-      predicate :{ "mip:silk_touch": 0.001},
+      predicate :{ "mip:silk_touch": 1},
       model     :{ "minecraft:item/silky_smooth/diamond_pickaxe" }
     }
   ]
