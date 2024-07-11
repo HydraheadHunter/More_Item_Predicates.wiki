@@ -23,8 +23,9 @@ Stored causes the predicate to only check an item's `stored_enchantments` data c
 Level changes the predicate from a binary to a float. The predicate to check the enchantments' levels in both components and returns whichever level is higher. The value is coerced between `0` and `1` by dividing by `1,000` (so `1` = `0.001`).
 
 ## Example Uses
-```
+
 A model which an enchanted book a special model, if it has mending, any level of bane of arthropods, or each level of knockback.
+```
 {
   "parent": "minecraft:item/handheld",
   "textures: { "layer0": "minecraft/item/enchanted_book},
