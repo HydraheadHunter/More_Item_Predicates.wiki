@@ -9,7 +9,7 @@ Enchantments should not be confused with [Stored Enchantments](https://github.co
 
 To illustrate the difference between `enchantments` and `stored_enchantments`, attacking an entity with an `enchanted_book[enchantments={fire_aspect:1}]` would set the entity on fire, per `Fire Aspect II` while attacking with an `enchanted_book[stored_enchantments={fire_aspect:2}]` would not. Crosswise, the `stored_enchantments` book could be used in an anvil to add enchantments to items while the `enchantments` book could not.
 
-### Example Uses
+## Example Uses
 A model which gives a stick a special model if it has been enchanted.
 ```
 {
