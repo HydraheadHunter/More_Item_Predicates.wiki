@@ -1,5 +1,5 @@
 # Key
-`mip:[enchantment_name]`
+`mip:[enchantment_key]`
 
 eg `mip:mending`
 
@@ -10,4 +10,4 @@ eg `mip:mending`
 `mip:[enchantment_name].stored`
 
 # Function
-Available for each vanilla minecraft enchantment,  
+Available for each vanilla minecraft enchantment, 
