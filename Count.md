@@ -1,6 +1,10 @@
-A predicate based on the number of items in a stack. The item count is coerced intoa float between `0` and `1` y dividing by `10,000` (so `1` = `0.00001`).
+# Predicate
+`more_item_predicates:count`
 
-Any stack with the specified number of items, or more, will have its' model over-ridden.
+# Function
+Count checks how many items are in a stack. The stack's item count is coerced into a float between `0` and `1` y dividing it by `10,000` (so `1` = `0.00001`).
+
+Any stack with the specified number of items, or more, in it will have its' model over-ridden.
 
 ### Example uses
 
