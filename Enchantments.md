@@ -14,10 +14,23 @@ A model which gives a stick a special model if it has been enchanted.
 ```
 {
   "parent": "minecraft:item/handheld",
-  "textures: { "layer0": "minecraft/item/sugar_cane},
+  "textures: { "layer0": "minecraft/item/stick},
   "overrides":[
     {
       predicate :{ "mip:enchantments": 1},
+      model     :{ "minecraft:item/magic_stick"  }
+    }
+  ]
+}
+```
+A model which gives a diamond sword a special model if it has not been enchanted.
+```
+{
+  "parent": "minecraft:item/handheld",
+  "textures: { "layer0": "minecraft/item/diamond_sword},
+  "overrides":[
+    {
+      predicate :{ "mip:enchantments": 0},
       model     :{ "minecraft:item/magic_stick"  }
     }
   ]
