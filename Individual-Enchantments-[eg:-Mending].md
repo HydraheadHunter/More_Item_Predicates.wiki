@@ -5,17 +5,24 @@ eg `mip:mending`
 
 ## Optionals
 
-`mip:[enchantment_name].active`
-
-`mip:[enchantment_name].stored`
-
 # Function
-Available for each vanilla minecraft enchantment, Individual Enchantments checks both of an item's `enchantments` and `stored_enchantments` item data components to see if either has the specified enchantment at or above the specified level. The enchantment level is coerced into a float between `0` and `1` by dividing by `1,000` (so, `Level 1` = `0.001`).
+Available for each vanilla minecraft enchantment, Individual Enchantment Keys are binary checks to both of an item's `enchantments` and `stored_enchantments` item data components. If either has the specified enchantment at any level, it's a `1`. Otherwise, if both do not, it's a `0`.
 
-# Options
-Each individual enchantment can be suffixed with `.active` or `.stored`. Doing so will cause the predicate to only check an item's `enchantments` or its' `stored_enchantments` respectively. While I don't believe this option will see much use, as items it'd differenciate between don't occur in normal vanilla gameplay, it was easy enough to add that I don't really care.
+## Optionals
 
-### Example Uses
+### Active
+`mip:[enchantment_name].active`
+Active causes the predicate to only check an item's `enchantments` data component.
+
+### Stored
+`mip:[enchantment_name].stored`
+Stored causes the predicate to only check an item's `stored_enchantments` data component.
+
+### Level
+`mip:[enchantment_name].level`
+Level changes the predicate from a binary to a float. The predicate to check the enchantments' levels in both components and returns whichever level is higher. The value is coerced between `0` and `1` by dividing by `1,000` (so `1` = `0.001`).
+
+## Example Uses
 ```
 A model which an enchanted book a special model, if it has mending, any level of bane of arthropods, or each level of knockback.
 {
