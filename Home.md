@@ -1,4 +1,4 @@
-This mod adds more predicates for use in overriding item model .jsons, in order to enable more flexible texture packs.
+More Item Predicates is a client-side mode which adds more predicates for item model .jsons to use in overrides, allowing for texture packs to use a wider array of features.
 
 The onus for this mods existance is I was tired on waiting for CIT Resewn to update to 1.21 so that I could have enchanted books render based on their stored effects, and enchanted picks their enchantments, so I thought: I'll do it myself.
 
