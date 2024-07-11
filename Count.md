@@ -1,4 +1,4 @@
-# Predicate
+# Key
 `more_item_predicates:count`
 
 # Function
